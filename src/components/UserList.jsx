@@ -170,7 +170,7 @@ const UserList = () => {
                     <Modal.Title>Edit User details</Modal.Title>
                   </Modal.Header>
                   <Modal.Body>
-                      <Form  onSubmit={handleEditSubmit}>
+                      <Form onSubmit={handleEditSubmit}>
 
                       <div  style={{ justifySelf:"center" ,position:"relative"}}>
                         

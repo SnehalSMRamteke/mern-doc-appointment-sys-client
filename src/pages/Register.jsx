@@ -74,43 +74,27 @@ const RegisterPage = () => {
                 {/* Password */}
                 <div className="mb-3">
                   <label className="form-label">Password *</label>
-                  <input
-                    type="password"
-                    className="form-control"
-                    name="password"
-                    value={formData.password}
-                    onChange={handleChange}
-                    required
-                  />
+                  <input type="password" className="form-control" name="password"
+                    value={formData.password} onChange={handleChange} required />
                 </div>
 
                 {/* Contact Number */}
                 <div className="mb-3">
                   <label className="form-label">Contact Number</label>
-                  <input
-                    type="text"
-                    className="form-control"
-                    name="contactNumber"
-                    value={formData.contactNumber}
-                    onChange={handleChange}
-                  />
+                  <input type="text" className="form-control" name="contactNumber"
+                    value={formData.contactNumber} onChange={handleChange} />
                 </div>
 
                 {/* Address */}
                 <div className="mb-3">
                   <label className="form-label">Address</label>
-                  <textarea
-                    className="form-control"
-                    name="address"
-                    rows="3"
-                    value={formData.address}
-                    onChange={handleChange}
-                  ></textarea>
+                  <textarea className="form-control" name="address" rows="3"
+                    value={formData.address} onChange={handleChange} ></textarea>
                 </div>
 
                 <div className="mb-3">
                   <label className="form-label">Profile image</label>
-                   <input type="file" className="form-control" name="imagePath"  rows="3"
+                   <input type="file" className="form-control" name="imagePath" rows="3"
                      accept="image/*" onChange={handleChange} />
                 </div>
 

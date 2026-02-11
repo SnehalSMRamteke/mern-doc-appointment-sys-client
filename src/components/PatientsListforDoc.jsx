@@ -21,18 +21,6 @@ const PatientsListforDoc = () => {
     const [doctors , setDoctors] = useState([])
     const [doctorId, setDoctorId] = useState("");
   
-// contactNumber: "586547976"
-// createdAt: "2026-01-09T06:10:39.054Z"
-// createdBy: "695e087ab6cf815bcb2ef211"
-// dateTime: "2026-01-10T21:30:00.000Z"
-// doctorId: "69610b9a95d95a4acec418c1"
-// doctorsname: "Jennie"
-// patientname: "Maggie"
-// status: "Pending"
-// updatedAt: "2026-01-12T14:23:31.720Z"
-// updatedBy: "69606fba7ef96a22ec746f7a"
-// _id: "69609bdf34ef4ceb522beda5"
-
 
    const [show, setShow] = useState(false);
    const handleClose = () => setShow(false);
